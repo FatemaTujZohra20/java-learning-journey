@@ -20,7 +20,7 @@ public class SeasonFinder {
                 System.out.println(month + " -> Summer");
                 break;
             case 9, 10, 11:
-                System.out.println(month + " -> Fail");
+                System.out.println(month + " -> Fall");
                 break;
             default:
                 System.out.println(month + " -> Not a month");
